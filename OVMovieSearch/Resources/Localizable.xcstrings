@@ -1,0 +1,43 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Movie not found!" : {
+      "comment" : "Translation of the default error message when  movie is not found",
+      "extractionState" : "manual"
+    },
+    "Movie Title to Search..." : {
+
+    },
+    "NoStars" : {
+      "comment" : "When there are nil or zero stars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No stars"
+          }
+        }
+      }
+    },
+    "Search" : {
+
+    },
+    "Welcome to Movie Search" : {
+
+    },
+    "XOfYStars" : {
+      "comment" : "X out of Y stars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld out of %lld stars"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
